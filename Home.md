@@ -1,9 +1,9 @@
 Welcome to the ESP8266 wiki!
 
 ##0.5-beta1 is out: it is for ESP8266 with at least 4M of flash
-it has several bug fix and 2 majors enhancement:
-1 - autentification process by login/password
-2 - OTA update using web browser 
+it has several bug fix and 2 majors enhancement:  
+1 - autentification process by login/password   
+2 - OTA update using web browser   
 https://github.com/luc-github/ESP8266/releases/tag/v0.5-beta.1
 minimum package necessary is 2.0.0-rc1
 
