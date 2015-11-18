@@ -1,6 +1,6 @@
 Welcome to the ESP8266 wiki!
 
-##0.5-beta1 is out: it is for ESP8266 with at least 4M of flash
+##0.5-beta 1 is out: it is for ESP8266 with at least 4M of flash
 it has several bug fixes and 2 major enhancements:  
 1 - autentification process by login/password   
 2 - OTA update using web browser   
