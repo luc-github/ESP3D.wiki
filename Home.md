@@ -7,7 +7,7 @@ it has several bug fixes and 2 major enhancements:
 https://github.com/luc-github/ESP8266/releases/tag/v0.5-beta.1
 minimum package necessary is 2.0.0-rc1
 
-ESP01 dedicated branch https://github.com/luc-github/ESP8266/tree/ESP-512K-64KSPIFFS is not updated as new ESP01 looks having more memory, and ESP12E module are in same price as ESP01, so not sure it worth to maintain a dedicated branch with limited features (TBC)
+ESP01 dedicated branch https://github.com/luc-github/ESP8266/tree/ESP-512K-64KSPIFFS is not updated as new ESP01 looks having more memory, and ESP12E module is at same price as ESP01, so not sure it worth to maintain a dedicated branch with limited features (TBC)
 
 ##0.4-beta 1 is out: it is compatible with ESP01/ESP12E      
 https://github.com/luc-github/ESP8266/releases/tag/v0.4-beta.1
