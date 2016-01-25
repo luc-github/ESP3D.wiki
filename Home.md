@@ -1,4 +1,13 @@
 Welcome to the ESP8266 wiki!
+##0.6 is under process - please stay tuned
+New UI / New features / TBD
+
+##0.5.1 is out: it is for ESP8266 with at least 1M of flash (new ESP01 / ESP12E / etc...)   
+Several small fixes, thanks @treepleks   
+New tool to visualize tpl files without upload, thanks @j0hnlittle    
+https://github.com/luc-github/ESP8266/releases/tag/v0.5.1    
+please use package version 2.0.0 and IDE 1.6.5    
+
 
 ##0.5-beta 1 is out: it is for ESP8266 with at least 4M of flash
 it has several bug fixes and 2 major enhancements:  
