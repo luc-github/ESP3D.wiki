@@ -22,7 +22,8 @@
 
 ## Download and install the code ##
 
-`4.`   Download the latest release of this project: https://github.com/luc-github/ESP8266/releases/tag/v0.6.2     
+`4.`   Download the latest release of this project:    
+https://github.com/luc-github/ESP8266/releases/tag/v0.6.2     
 `4.1`   Extract it to your sketchbook or other location     
 `4.2`   Open the Arduino IDE and open the ESP8266 subdirectory -> esp8266.ino
 
