@@ -44,12 +44,12 @@ If you are unsure how much flash memory your particular module has. you can figu
 5.  This compares what you have in Tools -> Board -> Flash Size to what is actually on the board...
 
 For example
-`Flash real id:   001340C8
-Flash real size: 524288
+``Flash real id:   001340C8`
+`Flash real size: 524288`
 
-Flash ide  size: 524288
-Flash ide speed: 40000000
-Flash ide mode:  DIO
-Flash Chip configuration ok.`
+`Flash ide  size: 524288`
+`Flash ide speed: 40000000`
+`Flash ide mode:  DIO`
+`Flash Chip configuration ok.``
 
 (NB:  If you dont get a 'Flash Chip configuration ok.' uploading will appear to work succesfully but the chip will crash on startup and never show an access point / serial output)
