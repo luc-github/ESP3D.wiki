@@ -27,10 +27,10 @@
 `4.2`   Open the Arduino IDE and open the ESP8266 subdirectory -> esp8266.ino
 
 `5.`   Configure your Board
-_NB:  Read this article for NB notes on selecting the correct Board settings._
+_NB:  Read[this article for NB notes](https://github.com/luc-github/ESP8266/wiki/Flash-Size) on selecting the correct Board settings._
 To recap:  
 `5.1`   Make sure you have the clock speed set to 160Mhz
-`5.2`   Make sure you have the correct Flash size selected (More details here)
+`5.2`   Make sure you have the correct Flash size selected (More details [here](https://github.com/luc-github/ESP8266/wiki/Flash-Size#figuring-out-the-flash-size))
 
 _Next:  Configure your ESP8266 for upload (USB to serial plugged in, GPIO0 and GPIO15 pulled low, RST pulled high)_
 
