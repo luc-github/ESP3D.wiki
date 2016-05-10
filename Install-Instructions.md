@@ -4,16 +4,16 @@
 
 `1.2`  Install the Arduino IDE
 
-`2.`  Open the Arduino IDE and click File, Preferences
-`2.1`   In the "Additional Boards Manager URL field:  Paste: http://arduino.esp8266.com/stable/package_esp8266com_index.json
-`2.2`   Click OK
-`2.3`   Click Tools -> Boards -> Board Manager
-``2.4`   Scroll to near the bottom, and find "esp8266 by ESP8266 Community) and click on the row
-`2.5`   On the "Select Version" dropdown, select version 2.2.0 and click Install
-`2.6`   Wait for the ESP8266 support to be installed
+`2.`  Open the Arduino IDE and click File, Preferences   
+`2.1`   In the "Additional Boards Manager URL field:  Paste: http://arduino.esp8266.com/stable/package_esp8266com_index.json   
+`2.2`   Click OK  
+`2.3`   Click Tools -> Boards -> Board Manager   
+`2.4`   Scroll to near the bottom, and find "esp8266 by ESP8266 Community) and click on the row   
+`2.5`   On the "Select Version" dropdown, select version 2.2.0 and click Install   
+`2.6`   Wait for the ESP8266 support to be installed   
 
-`3.`   Download and install the SPIFS Uploader tool:
-`3.1`   Go to https://github.com/esp8266/Arduino/blob/master/doc/filesystem.md#uploading-files-to-file-system
+`3.`   Download and install the SPIFS Uploader tool:  
+`3.1`   Go to https://github.com/esp8266/Arduino/blob/master/doc/filesystem.md#uploading-files-to-file-system   
 `3.2`   Download the ESP8266FS-0.2.0.zip tool from the page above
 `3.3`  Open a file manager to your Arduino sketchbook directory. If you don't know where that is, click File, Preferences in the Arduino IDE and look at the field: Sketchbook Location
 `3.4`   Inside your sketchbook folder, create a new directory called 'tools'
@@ -48,14 +48,14 @@ _Reboot the ESP8266 into run mode ((USB to serial removed , GPIO0 pulled high,  
 
 `9.`  Open a web browser on the connected device and navigate to http://192.168.0.1
 
-`10.`  Login in using admin/admin and configure the device to your choosing
-`10.1`  I recommend changing to Station mode and connecting to your home/office Wifi instead of staying in AP mode
-`10.2`  You may want to change the Baud rate
+`10.`  Login in using admin/admin and configure the device to your choosing   
+`10.1`  I recommend changing to Station mode and connecting to your home/office Wifi instead of staying in AP mode   
+`10.2`  You may want to change the Baud rate   
 `10.3`  You can change to DHCP,  or at the very least setup a Static IP you are familiar with.
 
 ## Wire up and use ##
 
-`11.`  Connect to your printer's serial port 
+`11.`  Connect to your printer's serial port    
 
 **Other NB things to keep in mind:**
 
