@@ -12,18 +12,19 @@ Reprap | http://reprap.org/wiki/G-code
 
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
-Repetier |  M105 |    | | 
+Repetier |  M105 | T:24.59 / 0 B:29.17 / 0 B@:0 @:0 T0:24.59 / 0 @0:0 T1:25.68 / 0 @1:0   | T and T0 are E0, T1 is E1, B is bed | Yes
 Marlin | M105 | | | 
-Smoothieware | M105 | | 
+Smoothieware | M105 | ok T:25.6 /0.0 @0 T1:24.5 /0.0 @0 B:25.7 /0.0 @0 | T is E0, T1 is E1, B is bed | Yes
 Reprap |  | 
 <HR>
 **Position query**
 
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
-Repetier |  M114|    | | 
+Repetier |  M114| X:0.00 Y:0.00 Z:0.000 E:0.0000
+ | | Yes
 Marlin | M114| | | 
-Smoothieware | M114| | 
+Smoothieware | M114| ok C: X:0.0000 Y:0.0000 Z:0.0000 E:0.000 |  | Yes
 Reprap |  | 
 
 <HR>
