@@ -27,3 +27,13 @@ Smoothieware | M114| ok C: X:0.0000 Y:0.0000 Z:0.0000 E:0.000 |  | Yes
 Reprap |  | 
 
 <HR>
+**SD Card file list**
+
+FW on Board |  GCODE | Answer | Note | Supported ? 
+------------ | ------------- | ------------- | ------------- | ------------- 
+Repetier |  M20 | Begin file list<br>sample1.g 599<br>MYFOLDER/<br>End file list<br> | filename and size, folder name end with / | Yes
+Marlin | M20| Begin file list<br>CURA~1.GCO<br>/MYFOLDER/CURA~1.GCO<br>End file list | only filename, folder name start with / | TBC
+Smoothieware | M20 | Begin file list<br>myfolder/<br>config.txt<br>End file list | only filename, folder name end with / | Yes
+Reprap |  | 
+
+<HR>
