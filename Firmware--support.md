@@ -21,8 +21,7 @@ Reprap |  |
 
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
-Repetier |  M114| X:0.00 Y:0.00 Z:0.000 E:0.0000
- | | Yes
+Repetier |  M114| X:0.00 Y:0.00 Z:0.000 E:0.0000 | | Yes
 Marlin | M114| | | 
 Smoothieware | M114| ok C: X:0.0000 Y:0.0000 Z:0.0000 E:0.000 |  | Yes
 Reprap |  | 
