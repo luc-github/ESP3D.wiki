@@ -12,4 +12,5 @@
 * ESP boards
  * [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
  * [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
+ * [Sonoff](https://github.com/luc-github/ESP3D/wiki/Sonoff)
 
