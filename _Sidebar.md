@@ -11,4 +11,5 @@
  * [On AZSMZ mini and AZSMZ lcd boards](https://github.com/luc-github/ESP3D/wiki/AZSMZ-mini-and-AZSMZ-lcd)
 * ESP boards
  * [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
+ * [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
 
