@@ -5,4 +5,5 @@
 * [Frequent Asked Questions](https://github.com/luc-github/ESP3D/issues?q=is%3Aissue+is%3Aclosed+label%3AFAQ)
 * How to connect ESP
  * [On RADDS board](https://github.com/luc-github/ESP3D/wiki/Where-to-ESP-connect-on-RADDS-board)
+ * [On Davinci board](https://github.com/luc-github/ESP3D/wiki/Davinci-1.0-and-2.0-board)
 
