@@ -1,6 +1,6 @@
 * [Home](https://github.com/luc-github/ESP3D/wiki)
 * [Firmware compatibility](https://github.com/luc-github/ESP3D/wiki/Firmware--support)
-* [Flash-Size](https://github.com/luc-github/ESP3D/wiki/Flash-Size)
+* [How to get the ESP Flash-Size](https://github.com/luc-github/ESP3D/wiki/Flash-Size)
 * [Install-Instructions](https://github.com/luc-github/ESP3D/wiki/Install-Instructions)
 * [Frequent Asked Questions](https://github.com/luc-github/ESP3D/issues?q=is%3Aissue+is%3Aclosed+label%3AFAQ)
 * How to connect ESP
