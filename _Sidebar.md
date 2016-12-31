@@ -9,7 +9,7 @@
  * [On MKS board](https://github.com/luc-github/ESP3D/wiki/MKS-Smoothieware-compatible)
  * [On Ramps 1.4](https://github.com/luc-github/ESP3D/wiki/Ramps-1.4)
  * [On AZSMZ mini and AZSMZ lcd boards](https://github.com/luc-github/ESP3D/wiki/AZSMZ-mini-and-AZSMZ-lcd)
- * [On Azteeg X5 mini](https://github.com/luc-github/ESP3D/blob/master/images/AzteegX5-mini/azteeg.PNG)
+ * [On Azteeg X5 mini](https://github.com/luc-github/ESP3D/wiki/Azteeg-X5-mini)
 * ESP boards
  * [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
  * [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
