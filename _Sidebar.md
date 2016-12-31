@@ -1,0 +1,5 @@
+* [Home](https://github.com/luc-github/ESP3D/wiki)
+* [Firmware](https://github.com/luc-github/ESP3D/wiki/Firmware--support)
+* [Flash-Size](https://github.com/luc-github/ESP3D/wiki/Flash-Size)
+* [Install-Instructions](https://github.com/luc-github/ESP3D/wiki/Install-Instructions)
+* [Frequent Asked Questions](https://github.com/luc-github/ESP3D/issues?q=is%3Aissue+is%3Aclosed+label%3AFAQ)
