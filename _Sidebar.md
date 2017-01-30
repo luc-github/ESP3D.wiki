@@ -6,7 +6,7 @@
 * How to connect ESP
  * [On RADDS board](https://github.com/luc-github/ESP3D/wiki/Where-to-ESP-connect-on-RADDS-board)
  * [On Davinci board](https://github.com/luc-github/ESP3D/wiki/Davinci-1.0-and-2.0-board)
- * [On MKS board](https://github.com/luc-github/ESP3D/wiki/MKS-Smoothieware-compatible)
+ * [On MKS Smoothieware board](https://github.com/luc-github/ESP3D/wiki/MKS-Smoothieware-compatible)
  * [On Ramps 1.4](https://github.com/luc-github/ESP3D/wiki/Ramps-1.4)
  * [On AZSMZ mini and AZSMZ lcd boards](https://github.com/luc-github/ESP3D/wiki/AZSMZ-mini-and-AZSMZ-lcd)
  * [On Azteeg X5 mini](https://github.com/luc-github/ESP3D/wiki/Azteeg-X5-mini)
