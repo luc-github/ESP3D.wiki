@@ -25,7 +25,7 @@
 `4.`   Download the latest release of this project:    
 https://github.com/luc-github/ESP8266/releases/tag/v0.6.2     
 `4.1`   Extract it to your sketchbook or other location     
-`4.2`   Open the Arduino IDE and open the ESP8266 subdirectory -> esp8266.ino
+`4.2`   Open the Arduino IDE and open the ESP8266 subdirectory -> esp8266.ino (or esp3d.ino for latest versions)
 
 `5.`   Configure your Board
 _NB:  Read[this article for NB notes](https://github.com/luc-github/ESP8266/wiki/Flash-Size) on selecting the correct Board settings._
@@ -42,12 +42,18 @@ _Next:  Configure your ESP8266 for upload (USB to serial plugged in, GPIO0 and G
 _Reboot the ESP8266 into run mode ((USB to serial removed , GPIO0 pulled high,  GPIO15 pulled low, RST pulled high)_
 
 `8.`  Fire up a device and scan for WIFI access points
+
 `8.1`  Find the AP called 'ESP8266' 
+
 `8.2`  Connect to the AP using the default password of '12345678'
 
 ## Initial Configuration ##
 
-`9.`  Open a web browser on the connected device and navigate to http://192.168.0.1
+`9.`  Open device web page on the AP connected device 
+
+`9.1`  Accept Captive portal redirect or
+
+`9.2`  Open a web browser and navigate to http://192.168.0.1
 
 `10.`  Login in using admin/admin and configure the device to your choosing   
 `10.1`  I recommend changing to Station mode and connecting to your home/office Wifi instead of staying in AP mode   
