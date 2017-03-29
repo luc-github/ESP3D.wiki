@@ -4,8 +4,8 @@ FW on Board |  GCODE
 ------------ | -------------  
 Repetier | https://github.com/repetier/Repetier-Firmware/blob/master/src/ArduinoDUE/Repetier/Repetier.ino#L39-L151 
 Repetier for Davinci | https://github.com/luc-github/Repetier-Firmware-0.92/blob/master/src/ArduinoDUE/Repetier/Repetier.ino#L39-L144 
-Marlin | http://www.marlinfw.org/articles/gcode/overview.html 
-Marlinkimbra |https://github.com/MagoKimbra/MarlinKimbra/blob/master/Documentation/GCodes.md 
+Marlin | http://marlinfw.org/meta/gcode/
+Marlinkimbra |https://github.com/MagoKimbra/MarlinKimbra/blob/V4_2_9/Documentation/GCodes.md 
 Smoothieware | http://smoothieware.org/supported-g-codes 
 Reprap | http://reprap.org/wiki/G-code 
 
