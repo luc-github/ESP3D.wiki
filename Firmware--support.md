@@ -1,4 +1,4 @@
-**References**
+## References
 
 FW on Board |  GCODE 
 ------------ | -------------  
@@ -9,8 +9,9 @@ Marlinkimbra |https://github.com/MagoKimbra/MarlinKimbra/blob/V4_2_9/Documentati
 Smoothieware | http://smoothieware.org/supported-g-codes 
 Reprap | http://reprap.org/wiki/G-code 
 
-<HR>
-**Temperature query**
+***
+
+## Temperature query
 
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
@@ -19,8 +20,9 @@ Marlin | M105 | ok T:25.8 /0.0 B:26.1 /0.0 T0:25.8 /0.0 T1:25.5 /0.0 @:0 B@:0 @0
 MarlinKimbra | M105 | ok T:26.4 /0.0 B:26.3 /0.0 T0:26.4 /0.0 T1:26.3 /0.0 @:0 B@:0 @0:0 @1:0 |T and T0 are E0, T1 is E1, B is bed | Yes
 Smoothieware | M105 | ok T:25.6 /0.0 @0 T1:24.5 /0.0 @0 B:25.7 /0.0 @0 | T is E0, T1 is E1, B is bed | Yes
 Reprap | M105 | ??? | | TBC 
-<HR>
-**Position query**
+
+***
+## Position query
 
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
@@ -30,8 +32,9 @@ MarlinKimbra | M114| X:0.00 Y:0.00 Z:0.00 E:0.00 Count X:0 Y:0 Z:0 | | Yes
 Smoothieware | M114| ok C: X:0.0000 Y:0.0000 Z:0.0000 E:0.000 |  | Yes
 Reprap | M114 | ??? | | TBC
 
-<HR>
-**SD Card file list**
+***
+
+## SD Card file list
 
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
@@ -41,4 +44,4 @@ MarlinKimbra | M20 | Begin file list<br>cura.gcode<br>MYFOLDER/<br>MYFOLDER/cura
 Smoothieware | M20 | Begin file list<br>myfolder/<br>config.txt<br>End file list | only filename, folder name end with / | Yes
 Reprap | M20 | ??? | | TBC 
 
-<HR>
+***
