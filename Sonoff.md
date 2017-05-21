@@ -1,4 +1,4 @@
-#Wiring Sonoff modules
+# Wiring Sonoff modules
 ![](https://github.com/luc-github/ESP3D/blob/master/images/Sonoff/Sonoff.png)
 
 Relay is connected by GPIO12, it can be handled using ESP201 command:
