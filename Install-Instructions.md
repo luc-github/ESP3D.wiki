@@ -13,7 +13,7 @@
 `2.6`   Wait for the ESP8266 support to be installed   
 
 `3.`   Download and install the SPIFS Uploader tool:  
-`3.1`   Go to https://github.com/esp8266/Arduino/blob/master/doc/filesystem.md#uploading-files-to-file-system   
+`3.1`   Go to https://github.com/esp8266/Arduino/blob/master/doc/filesystem.rst#uploading-files-to-file-system   
 `3.2`   Download the ESP8266FS-0.2.0.zip tool from the page above   
 `3.3`  Open a file manager to your Arduino sketchbook directory. If you don't know where that is, click File, Preferences in the Arduino IDE and look at the field: Sketchbook Location   
 `3.4`   Inside your sketchbook folder, create a new directory called 'tools'   
