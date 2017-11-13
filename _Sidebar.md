@@ -16,4 +16,5 @@
  2. [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
  3. [Sonoff](https://github.com/luc-github/ESP3D/wiki/Sonoff)
  4. [NodeMCU V2/V3](https://github.com/luc-github/ESP3D/wiki/NodeMCU)
+ 5. [Wemos D1 mini]https://github.com/luc-github/ESP3D/wiki/D1-mini
 
