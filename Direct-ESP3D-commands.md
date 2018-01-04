@@ -64,7 +64,7 @@ if RAW=YES do not set pinmode just read value
 * Save data string    
 `[ESP300]<data> pwd=<user/admin password>`   
 
-*Get data string   
+* Get data string   
 `[ESP301] pwd=<user/admin password>`   
 
 * Get full EEPROM settings content   
