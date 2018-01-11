@@ -39,7 +39,7 @@ Reprap | M114 | ??? | | TBC
 FW on Board |  GCODE | Answer | Note | Supported ? 
 ------------ | ------------- | ------------- | ------------- | ------------- 
 Repetier |  M20 | Begin file list<br>sample1.g 599<br>MYFOLDER/<br>End file list<br> | filename and size, folder name end with / | Yes
-Marlin | M20 | Begin file list<br>CURA~1.GCO<br>/MYFOLDER/CURA~1.GCO<br>End file list | only filename, folder name start with / | TBC
+Marlin | M20 | Begin file list<br>`CURA~1.GCO` <br>`/MYFOLDER/CURA~1.GCO` <br>End file list | only filename, folder name start with / | Yes
 MarlinKimbra | M20 | Begin file list<br>cura.gcode<br>MYFOLDER/<br>MYFOLDER/cura.gcode<br>End file list | only filename, folder name end with / | Yes
 Smoothieware | M20 | Begin file list<br>myfolder/<br>config.txt<br>End file list | only filename, folder name end with / | Yes
 Reprap | M20 | ??? | | TBC 
