@@ -12,7 +12,8 @@
 `2.5`   On the "Select Version" dropdown, select version 2.2.0 and click Install   
 `2.6`   Wait for the ESP8266 support to be installed   
 
-`3.`   Download and install the SPIFS Uploader tool:  
+`3.`   Download and install the SPIFFS Uploader tool    
+<B>EDIT:This part is no more necessary since FW 0.9.99 which contains self uploader </B>  
 `3.1`   Go to https://github.com/esp8266/Arduino/blob/master/doc/filesystem.rst#uploading-files-to-file-system   
 `3.2`   Download the ESP8266FS-0.2.0.zip tool from the page above   
 `3.3`  Open a file manager to your Arduino sketchbook directory. If you don't know where that is, click File, Preferences in the Arduino IDE and look at the field: Sketchbook Location   
@@ -23,29 +24,28 @@
 ## Download and install the code ##
 
 `4.`   Download the latest release of this project:    
-https://github.com/luc-github/ESP8266/releases/tag/v0.6.2     
+https://github.com/luc-github/ESP3D/releases/latest  
 `4.1`   Extract it to your sketchbook or other location     
 `4.2`   Open the Arduino IDE and open the ESP8266 subdirectory -> esp8266.ino (or esp3d.ino for latest versions)
 
 `5.`   Configure your Board
-_NB:  Read[this article for NB notes](https://github.com/luc-github/ESP8266/wiki/Flash-Size) on selecting the correct Board settings._
+_NB:  Read [this article for NB notes](https://github.com/luc-github/ESP8266/wiki/Flash-Size) on selecting the correct Board settings._
 To recap:  
 `5.1`   Make sure you have the clock speed set to 160Mhz  
 `5.2`   Make sure you have the correct Flash size selected (More details [here](https://github.com/luc-github/ESP8266/wiki/Flash-Size#figuring-out-the-flash-size))   
 
 _Next:  Configure your ESP8266 for upload (USB to serial plugged in, GPIO0 and GPIO15 pulled low, RST pulled high)_
 
-`6.`  Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U)
-
-`7.`  Upload the Template Data to the SPIFS filesystem:   Click Tools ESP8266 Sketch Data Upload
+`6.`  Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U) 
 
 _Reboot the ESP8266 into run mode ((USB to serial removed , GPIO0 pulled high,  GPIO15 pulled low, RST pulled high)_
 
-`8.`  Fire up a device and scan for WIFI access points
+`7.`  Fire up a device and scan for WIFI access points
 
-`8.1`  Find the AP called 'ESP8266' 
+`7.1`  Find the AP called 'ESP8266' 
 
-`8.2`  Connect to the AP using the default password of '12345678'
+`7.2`  Connect to the AP using the default password of '12345678'
+`7.3`  Upload index.html.gz file to the SPIFFS filesystem using web page uploader
 
 ## Initial Configuration ##
 
