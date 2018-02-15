@@ -1,4 +1,5 @@
-For people not willing to read check this great video from Chris Riley : https://www.youtube.com/watch?v=pJGBRriNc9I
+For people not willing to read check this great video from Chris Riley :
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/pJGBRriNc9I/0.jpg)](https://www.youtube.com/watch?v=pJGBRriNc9I)
 
 ## Download and prepare the Arduino IDE: ##
 
