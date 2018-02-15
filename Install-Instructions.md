@@ -1,7 +1,5 @@
 ## Download and prepare the Arduino IDE: ##
 
-For people not willing to read check this great video from Chris Riley : https://www.youtube.com/watch?v=pJGBRriNc9I
-
 `1.1`  Install Arduino IDE version 1.6.8 from https://www.arduino.cc/en/Main/Software
 
 `1.2`  Install the Arduino IDE
