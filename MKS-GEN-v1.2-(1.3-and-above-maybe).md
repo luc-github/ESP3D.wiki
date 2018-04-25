@@ -6,4 +6,5 @@ ESP12E is connected to the AUX1
 
 ESP12E RX is connected to the pin NEAR GND of the upper row  
 ESP12E TX is connected to the adiacent pin at the end of the upper row
-More to come, as I' modificng some picture to show the things  better  
+
+More to come, as I'm modifying some picture to show things in a better way.  
