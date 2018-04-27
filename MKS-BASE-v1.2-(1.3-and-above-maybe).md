@@ -5,7 +5,7 @@ I have used and ESP12E with the standard schematics, with one important differen
 
 ESP12E is connected to the AUX1 
 
-ESP12E RX is connected to the pin NEAR GND of the upper row  
-ESP12E TX is connected to the adiacent pin at the end of the upper row
+ESP12E RX is connected to the pin NEAR GND of the upper row (Marked TXD on pinout.)  
+ESP12E TX is connected to the adiacent pin at the end of the upper row (Marked RXD on pinout.)
 
 ![](https://github.com/luc-github/ESP3D/blob/master/images/MKS-1.2/board.png) 
