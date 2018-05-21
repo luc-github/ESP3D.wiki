@@ -14,6 +14,7 @@
  7. [On BIQU KFB2.0](https://github.com/luc-github/ESP3D/wiki/BIQU-KFB2.0)
  8. [On Wanhao D6 / MonoPrice Maker Ultimate](https://github.com/luc-github/ESP3D/wiki/Wanhao-D6---MonoPrice-Maker-Ultimate)
  9. [On MKS BASE V1.2 and above](https://github.com/luc-github/ESP3D/wiki/MKS-BASE-v1.2-(1.3-and-above-maybe))
+10. [On Creality CR-10/Ender 3](https://github.com/luc-github/ESP3D/wiki/Creality-CR-10---Ender-3)
 * ESP boards
  1. [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
  2. [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
