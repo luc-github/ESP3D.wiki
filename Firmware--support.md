@@ -8,7 +8,7 @@ Marlin | http://marlinfw.org/meta/gcode/
 Marlinkimbra |https://github.com/MagoKimbra/MarlinKimbra/blob/V4_2_9/Documentation/GCodes.md 
 Smoothieware | http://smoothieware.org/supported-g-codes 
 GRBL | https://github.com/gnea/grbl/wiki/Grbl-v1.1-Commands 
-Reprap | https://duet3d.dozuki.com/Wiki/Gcode#Section_M20_List_SD_card 
+Reprap | https://duet3d.dozuki.com/Wiki/Gcode   
 
 ***
 
