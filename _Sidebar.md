@@ -5,7 +5,7 @@
 * [Install-Instructions](https://github.com/luc-github/ESP3D/wiki/Install-Instructions)
 * [Frequent Asked Questions](https://github.com/luc-github/ESP3D/issues?q=is%3Aissue+is%3Aclosed+label%3AFAQ)
 * How to connect ESP ?
- 1. [On RADDS board](https://github.com/luc-github/ESP3D/wiki/Where-to-ESP-connect-on-RADDS-board)
+ 1. [On RADDS board](https://github.com/luc-github/ESP3D/wiki/Where-to-connect-ESP-on-RADDS-board)
  2. [On Davinci board](https://github.com/luc-github/ESP3D/wiki/Davinci-1.0-and-2.0-board)
  3. [On MKS Smoothieware board](https://github.com/luc-github/ESP3D/wiki/MKS-Smoothieware-compatible)
  4. [On Ramps 1.4](https://github.com/luc-github/ESP3D/wiki/Ramps-1.4)
