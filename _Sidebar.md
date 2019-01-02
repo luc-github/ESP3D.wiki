@@ -17,6 +17,7 @@
 10. [On Creality CR-10 / Ender3](https://github.com/luc-github/ESP3D/wiki/Creality-CR-10-Ender-3)
 11. [On Creality Ender 4](https://github.com/luc-github/ESP3D/wiki/Creality-Ender-4)
 12. [On Smoothieboard](https://github.com/luc-github/ESP3D/wiki/Smoothieboard)
+13. [On Anycubic i3 mega - Trigorilla 8bit](https://github.com/luc-github/ESP3D/wiki/Trigorilla)
 * ESP boards
  1. [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
  2. [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
