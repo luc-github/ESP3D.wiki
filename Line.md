@@ -1,4 +1,4 @@
-Line Notification (https://line.me)
+Line Notification (https://line.me)   
 `[ESP610]type=LINE T1=<token1>`
 
 Considering you have line account and you already installed line on you phone/PC:
