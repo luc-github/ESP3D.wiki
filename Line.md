@@ -21,7 +21,7 @@ Considering you have line account and you already installed line on you phone/PC
 6 - Save the generate token in ESP3D, and set Line as notification supplier    
 `[ESP610]type=LINE T1=xxxxxxxxxxxxxxxxxx`  
 
-7 - type `[ESP610]` to verify (T1 and T2 won't be displayed)   
+7 - type `[ESP610]` to verify (T1 won't be displayed)   
 
 8 - Try to send message:   
 `[ESP600]Hi there, test from ESP3D`
