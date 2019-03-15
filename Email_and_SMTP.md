@@ -10,7 +10,7 @@ for example `luc@gmail.com#smtp.gmail.com:465`
 1 - type the parameters:   
 `[ESP610]type=EMAIL T1=luc@gmail.com T2=mypassword TS=luc@gmail.com#smtp.gmail.com:465`  
 
-2 - type   `[ESP610]` to verify    
+2 - type `[ESP610]` to verify (T1 and T2 won't be displayed)      
 
 3 - Try to send message:   
 [ESP600]Hi there, test from ESP3D   
