@@ -15,7 +15,7 @@ Considering you have line account and you already installed line on you phone/PC
 4 - Once token is created you need to copy it   
 ![](https://github.com/luc-github/ESP3D/blob/3.0/images/Notifications/Line/Token1.PNG)
 
-5 - You can create as man token you want and delete the ones you do not need   
+5 - You can create as many tokens you want, and delete the ones you do not need   
 ![](https://github.com/luc-github/ESP3D/blob/3.0/images/Notifications/Line/TokenManagement.PNG)
 
 6 - Save the generate token in ESP3D    
