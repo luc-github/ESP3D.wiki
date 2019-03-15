@@ -18,7 +18,7 @@ Considering you have line account and you already installed line on you phone/PC
 5 - You can create as many tokens you want, and delete the ones you do not need   
 ![](https://github.com/luc-github/ESP3D/blob/3.0/images/Notifications/Line/TokenManagement.PNG)
 
-6 - Save the generate token in ESP3D    
+6 - Save the generate token in ESP3D, and set Line as notification supplier    
 `[ESP610]type=LINE T1=xxxxxxxxxxxxxxxxxx`
 
 7 - Try to send message:   
