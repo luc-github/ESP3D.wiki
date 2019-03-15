@@ -18,5 +18,7 @@ Considering you have pushover account (even just trial) and you already installe
 5 - Save the generate token 1 and token 2 in ESP3D    
 `[ESP610]type=PUSHOVER T1=xxxxxxxxxxxxxxxxxx T1=yyyyyyyyyyyyyyyyy`   
 
-6 - Try to send message:    
+6 - type `[ESP610]` to verify (T1 and T2 won't be displayed)   
+
+7 - Try to send message:    
 `[ESP600]Hi there, test from ESP3D`
