@@ -14,5 +14,5 @@ To send message:
 
 Here the possible notifications:
 * [Line Notification](https://github.com/luc-github/ESP3D/wiki/Line) (https://line.me) Free
-* Pushover (https://pushover.net/) not Free
+* [Pushover Notification](https://github.com/luc-github/ESP3D/wiki/Pushover) (https://pushover.net/) not Free
 * Email using SMTP and HTTPS 
