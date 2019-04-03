@@ -73,3 +73,8 @@ _Reboot the ESP8266 into run mode ((USB to serial removed , GPIO0 pulled high,  
 
 
 * If you mess up a configuration you can pull down GPIO2 during reset/powerup to wipe the settings stored in EEPROM.
+
+# Still having issue ?
+If behavior is not consistent, you may need to erase the full flash, for that use the esptool present in your ESP core instalation in tools directory with option `--chip auto erase_flash`   
+So in my case on git version of ESP32 under windows :    
+`C:\Users\user\Documents\Arduino\hardware\espressif\esp32\tools\esptool>esptool.exe --chip auto erase_flash`
