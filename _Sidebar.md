@@ -6,6 +6,7 @@
 * [Notifications in 3.X](https://github.com/luc-github/ESP3D/wiki/Notifications-in-3.X)
 * [Frequent Asked Questions](https://github.com/luc-github/ESP3D/issues?q=is%3Aissue+is%3Aclosed+label%3AFAQ)
 * How to connect ESP ?
+* [How Notification using SMTP and HTTPS](https://github.com/luc-github/ESP3D/wiki/Email_and_SMTP)
  1. [On RADDS board](https://github.com/luc-github/ESP3D/wiki/Where-to-connect-ESP-on-RADDS-board)
  2. [On Davinci board](https://github.com/luc-github/ESP3D/wiki/Davinci-1.0-and-2.0-board)
  3. [On MKS Smoothieware board](https://github.com/luc-github/ESP3D/wiki/MKS-Smoothieware-compatible)
