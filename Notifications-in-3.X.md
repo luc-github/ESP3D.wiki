@@ -16,7 +16,7 @@ Note:
 * on Smoothieware   
 `M1000 echo [ESP600]msg`
 
-### Here the possible notifications:
+### Here the possible notifications setups:
 * [Line Notification](https://github.com/luc-github/ESP3D/wiki/Line) (https://line.me) Free
 * [Pushover Notification](https://github.com/luc-github/ESP3D/wiki/Pushover) (https://pushover.net/) not Free
 * [Email using SMTP and HTTPS](https://github.com/luc-github/ESP3D/wiki/Email_and_SMTP) Free
