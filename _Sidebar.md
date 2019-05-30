@@ -3,7 +3,7 @@
 * [How to get the ESP Flash-Size](https://github.com/luc-github/ESP3D/wiki/Flash-Size)
 * [Direct ESP3D commands](https://github.com/luc-github/ESP3D/wiki/Direct-ESP3D-commands)
 * [Install-Instructions](https://github.com/luc-github/ESP3D/wiki/Install-Instructions)
-* [Notifications in 3.X](https://github.com/luc-github/ESP3D/wiki/Notifications-in-3.X)
+* [Notifications](https://github.com/luc-github/ESP3D/wiki/Notifications)
 * [Frequent Asked Questions](https://github.com/luc-github/ESP3D/issues?q=is%3Aissue+is%3Aclosed+label%3AFAQ)
 * How to connect ESP ?
  1. [On RADDS board](https://github.com/luc-github/ESP3D/wiki/Where-to-connect-ESP-on-RADDS-board)
