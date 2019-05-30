@@ -14,7 +14,7 @@ Note:
 `M118 [ESP600]msg`
 
 * on Smoothieware   
-`M1000 echo [ESP600]msg`
+`echo [ESP600]msg`
 
 ### Here the possible notifications setups:
 * [Line Notification](https://github.com/luc-github/ESP3D/wiki/Line) (https://line.me) Free
