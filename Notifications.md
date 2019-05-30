@@ -7,7 +7,7 @@ Note:
 - Get will give type and settings only, not the protected T1/T2
 - Depending of notification supplier the parameters changes
 
-### Ho to send message :  
+### How to send message :  
 Just add following command in your slicer's end script, or manualy on your GCODE file:   
 `[ESP600]msg [pwd=<admin password>]`
 
