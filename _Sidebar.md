@@ -22,6 +22,7 @@
 * ESP boards
  1. [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
  2. [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
+ 2.2 [ESP 12F based serial wifi module](https://github.com/luc-github/ESP3D/wiki/Cheap-ESP-12F-based-serial-wifi-module-with-ESP3d)
  3. [Sonoff](https://github.com/luc-github/ESP3D/wiki/Sonoff)
  4. [NodeMCU V2/V3](https://github.com/luc-github/ESP3D/wiki/NodeMCU)
  5. [Wemos D1 mini](https://github.com/luc-github/ESP3D/wiki/D1-mini)
