@@ -21,7 +21,7 @@
 13. [On Anycubic i3 mega - Trigorilla 8bit](https://github.com/luc-github/ESP3D/wiki/Trigorilla)
 * ESP boards
  1. [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
- 2. [ESP-01 serial wifi module])https://github.com/luc-github/ESP3D/wiki/ESP-01-serial-wifi-module)
+ 2. [ESP-01 serial wifi module](https://github.com/luc-github/ESP3D/wiki/ESP-01-serial-wifi-module)
  3. [ESP-12E/F](https://github.com/luc-github/ESP3D/wiki/ESP8266-12E-F)
  4. [ESP 12F serial wifi module](https://github.com/luc-github/ESP3D/wiki/Cheap-ESP-12F-based-serial-wifi-module)
  5. [Sonoff](https://github.com/luc-github/ESP3D/wiki/Sonoff)
