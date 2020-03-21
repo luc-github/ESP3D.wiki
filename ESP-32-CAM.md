@@ -1,6 +1,7 @@
 # Wiring ESP32 CAM
 Once the board is programmed, the wiring to the printer board should be like this:
-![image](https://drive.google.com/file/d/1LFed0VxQdsHfmV-LBdGRsrWoC5ALHko5/view?usp=sharing)
+![ESP32 CAM connection diagram](https://user-images.githubusercontent.com/62440824/77234429-a7af8180-6bae-11ea-9121-d215436c38a2.png)
+
 
 note: this is not the only way to connect the board.
 * other values for the resistors could be used (always in the ratio 1:2)
