@@ -27,4 +27,5 @@
  5. [Sonoff](https://github.com/luc-github/ESP3D/wiki/Sonoff)
  6. [NodeMCU V2/V3](https://github.com/luc-github/ESP3D/wiki/NodeMCU)
  7. [Wemos D1 mini](https://github.com/luc-github/ESP3D/wiki/D1-mini)
+ 8. [ESP32-Cam](https://github.com/luc-github/ESP3D/wiki/ESP-32-CAM) 
 
