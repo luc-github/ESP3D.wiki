@@ -19,6 +19,7 @@
 11. [On Creality Ender 4](https://github.com/luc-github/ESP3D/wiki/Creality-Ender-4)
 12. [On Smoothieboard](https://github.com/luc-github/ESP3D/wiki/Smoothieboard)
 13. [On Anycubic i3 mega - Trigorilla 8bit](https://github.com/luc-github/ESP3D/wiki/Trigorilla)
+14. [On Anet A8](https://github.com/luc-github/ESP3D/wiki/How-to-connect-on-ANET-A8)
 * ESP boards
  1. [ESP-01](https://github.com/luc-github/ESP3D/wiki/ESP8266-01)
  2. [ESP-01 serial wifi module](https://github.com/luc-github/ESP3D/wiki/ESP-01-serial-wifi-module)
