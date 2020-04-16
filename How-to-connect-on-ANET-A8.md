@@ -1,4 +1,5 @@
 # Connecting Anet A8 to ESP Boards
+## This is for versions ≤1.5
 ## Preparation.
 ### Step 1
 You will also have to unsolder the resistors R52 and R53 – they are zero ohm resistors, and serve no other purpose than connecting the atmega chip directly to the onboard USB to UART converter (the CH340 chip). Do it VERY careful – you don’t want to damage your board. If you don’t feel confident – don’t do it.
@@ -48,3 +49,8 @@ Connect the ESP to J3 Pinout
   </tr>
 </table>
 For more Info check http://lokspace.eu/anet-a8-wifi-mod/
+
+# For connecting version 1.7 Anet boards
+Unlike older boards this board does not require you to remove any resistors. 
+You will have to solder two wires from number 9 and number 10 its recommender to connect these to pin 1 and 2 of J3 connector. ![Board](https://user-images.githubusercontent.com/51383186/59010169-9d471580-8830-11e9-97a9-ba0b46776449.jpg)
+ 
