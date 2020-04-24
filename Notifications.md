@@ -1,4 +1,4 @@
-## From 2.1 only 
+## From 2.1 version only 
 ### How to setup the parameters:
 
 * Set/Get Notification settings   
@@ -22,4 +22,4 @@ Just add following command in your slicer's end script, or manualy on your GCODE
 * [Line Notification](https://github.com/luc-github/ESP3D/wiki/Line) (https://line.me) Free
 * [Pushover Notification](https://github.com/luc-github/ESP3D/wiki/Pushover) (https://pushover.net/) not Free
 * [Email using SMTP and HTTPS](https://github.com/luc-github/ESP3D/wiki/Email_and_SMTP) Free
-* [Telegram Notification](https://github.com/luc-github/ESP3D/wiki/Telegram) Free (on ESP3D 3.X)
+* [Telegram Notification](https://github.com/luc-github/ESP3D/wiki/Telegram) Free (from ESP3D 3.0 version)
