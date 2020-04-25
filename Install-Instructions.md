@@ -48,6 +48,7 @@ _Reboot the ESP8266 into run mode ((USB to serial removed , GPIO0 pulled high,  
 `7.1`  Find the AP called 'ESP8266' 
 
 `7.2`  Connect to the AP using the default password of '12345678'
+
 `7.3`  Upload index.html.gz file to the SPIFFS filesystem using web page uploader
 
 ## Initial Configuration ##
