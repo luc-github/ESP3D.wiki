@@ -12,8 +12,11 @@ Just add following command in your slicer's end script, or manualy on your GCODE
 `[ESP600]msg [pwd=<admin password>]`
 
 ### How to ask printer to send command from file played from SD:
- * on Repetier/Marlin   
+* on Repetier   
 `M118 [ESP600]msg`
+
+* on Marlin   
+`M118 P0 [ESP600]msg`
 
 * on Smoothieware   
 `echo [ESP600]msg`
