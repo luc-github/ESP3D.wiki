@@ -25,8 +25,8 @@ There are several points to take care. One should check that
 
 For the divider bridge a value of R1=1k and R2=2.2k will be fine.
 You could also use 10k and 22k or anything near a factor 2.
-
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/dividerBridge.png' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/dividerBridge.png" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/dividerBridge.png' width='200'></a><br>
 click to enlarge
 
 
@@ -71,22 +71,26 @@ click to enlarge
 #### Step 1
 
 You will also have to unsolder the resistors R52 and R53 – they are zero ohm resistors, and serve no other purpose than connecting the atmega chip directly to the onboard USB to UART converter (the CH340 chip). Do it VERY careful – you don’t want to damage your board. If you don’t feel confident – don’t do it.
-
-<img src='http://lokspace.eu/wp-content/uploads/2017/01/image08-300x300.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image08-300x300.jpg" target="_blank">
+<img src='http://lokspace.eu/wp-content/uploads/2017/01/image08-300x300.jpg' width='200'>
+</a><br>
 click to enlarge
 
 #### Step 2
 
 Now prepare the printer’s motherboard. It requires a simple modification, that does not interfere with it’s operation afterwards – just solder 3 pin x 2 row male header on J8, and add 2 jumpers (or jumper wires) as shown on the picture:
 
-<img src='http://lokspace.eu/wp-content/uploads/2017/01/image05-300x300.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image05-300x300.jpg" target="_blank">
+<img src='http://lokspace.eu/wp-content/uploads/2017/01/image05-300x300.jpg' width='200'>
+</a><br>
 click to enlarge
 
 #### Step 3
 
 Connect the ESP to J3 repsecting pinout
-
-<img src='http://lokspace.eu/wp-content/uploads/2017/01/image00-232x300.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image00-232x300.jpg" target="_blank">
+<img src='http://lokspace.eu/wp-content/uploads/2017/01/image00-232x300.jpg' width='200'>
+</a><br>
 click to enlarge
 
 |ESP|J3|
@@ -103,7 +107,9 @@ For more Info check <http://lokspace.eu/anet-a8-wifi-mod/>
 
 Unlike older boards this board does not require you to remove any resistors.  
 You will have to solder two wires from number 9 and number 10 its recommender to connect these to pin 1 and 2 of J3 connector.  
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/board.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/board.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/board.jpg' width='200'>
+</a><br>
 click to enlarge
 
 ---
@@ -118,21 +124,27 @@ UART0 is normally used by USB port so don't use both together - so this hack pig
 <a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Trigorilla/board.jpg" target="_blank"><img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Trigorilla/board.jpg' width='200'></a><br>
 click to enlarge
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Trigorilla/nodemcu.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Trigorilla/nodemcu.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Trigorilla/nodemcu.jpg' width='200'>
+</a><br>
 click to enlarge
 
 ---
 
 ### AZSMZ LCD board
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AZSMZ-mini/AZSMZ-12864-LCD.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AZSMZ-mini/AZSMZ-12864-LCD.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AZSMZ-mini/AZSMZ-12864-LCD.jpg' width='200'>
+</a><br>
 click to enlarge
 
 ---
 
 ### AZSMZ-mini board
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AZSMZ-mini/AZSMZ-mini.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AZSMZ-mini/AZSMZ-mini.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AZSMZ-mini/AZSMZ-mini.jpg' width='200'>
+</a><br>
 click to enlarge
 
 If you don't have the soldering skills to grab the connectors from the unpopulated ethernet connection, you can also get 3.3v and GND from the ISP header (bottom left on the diagram above).
@@ -140,8 +152,9 @@ If you don't have the soldering skills to grab the connectors from the unpopulat
 ---
 
 ### Azteeg X5 mini board
-
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AzteegX5-mini/azteeg.PNG' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AzteegX5-mini/azteeg.PNG" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/AzteegX5-mini/azteeg.PNG' width='200'>
+</a><br>
 click to enlarge
 
 ---
@@ -150,7 +163,9 @@ click to enlarge
 
 all in one Ramps1.4/Mega2560 R3 controller based
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/BIQU-KFB2.0/board.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/BIQU-KFB2.0/board.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/BIQU-KFB2.0/board.jpg' width='200'>
+</a><br>
 click to enlarge
 
 ---
@@ -159,12 +174,14 @@ click to enlarge
 
 For the Sanguino based CR-10 and Ender printers you will need to solder to any of the via circled (can also be done in the backside of board), or to the legs of the Arduino or ftdi. Connect TX from the board to RX of Wemos D1 mini and RX from board to TX of Wemos D1 mini. 5v and GND are located in the six pin header next to the LCD connector.
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/CR10/board.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/CR10/board.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/CR10/board.jpg' width='200'></a><br>
 click to enlarge  
 
 Since soldering might be difficult because the solder points are so close to each other, another option is to scrape off the insulation from the traces on the backside and solder there. Be extra careful not to scrape the surrounding ground plane. You need suitable fine scraping tools for this. The picture below shows an Ender-2 PCB.
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/CR10/traces.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/CR10/traces.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/CR10/traces.jpg' width='200'></a><br>
 click to enlarge
 
 ---
@@ -173,7 +190,8 @@ click to enlarge
 
 You will need to solder to small circle, or to the legs of the ATmega2560 (RXD0 pin 2, TXD0 pin 3)
 
-<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/ender4/board.jpg' width='200'><br>
+<a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/ender4/board.jpg" target="_blank">
+<img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/ender4/board.jpg' width='200'></a><br>
 click to enlarge
 
 ---
