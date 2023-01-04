@@ -24,7 +24,8 @@ There are several points to take care. One should check that
 2 & 3 are not destructive there is just a slight risk signals are not read correctly. But it will work in most case as the limit values given by datasheets are rarelly met in mild conditions (using near 25°C and low current flowing from Tx to Rx)
 
 For the divider bridge a value of R1=1k and R2=2.2k will be fine.
-You could also use 10k and 22k or anything near a factor 2.
+You could also use 10k and 22k or anything near a factor 2.   
+
 <a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/dividerBridge.png" target="_blank">
 <img src='https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/dividerBridge.png' width='200'></a><br>
 click to enlarge
@@ -93,7 +94,8 @@ Connect the ESP to J3 repsecting pinout
 <a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image00-232x300.jpg" target="_blank">
 <img src='http://lokspace.eu/wp-content/uploads/2017/01/image00-232x300.jpg' width='200'>
 </a><br>
-click to enlarge
+click to enlarge   
+
 
 |ESP|J3|
 |:---:|:---:|
