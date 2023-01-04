@@ -70,7 +70,8 @@ click to enlarge
 
 #### Step 1
 
-You will also have to unsolder the resistors R52 and R53 – they are zero ohm resistors, and serve no other purpose than connecting the atmega chip directly to the onboard USB to UART converter (the CH340 chip). Do it VERY careful – you don’t want to damage your board. If you don’t feel confident – don’t do it.
+You will also have to unsolder the resistors R52 and R53 – they are zero ohm resistors, and serve no other purpose than connecting the atmega chip directly to the onboard USB to UART converter (the CH340 chip). Do it VERY careful – you don’t want to damage your board. If you don’t feel confident – don’t do it.    
+
 <a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image08-300x300.jpg" target="_blank">
 <img src='http://lokspace.eu/wp-content/uploads/2017/01/image08-300x300.jpg' width='200'>
 </a><br>
@@ -78,7 +79,7 @@ click to enlarge
 
 #### Step 2
 
-Now prepare the printer’s motherboard. It requires a simple modification, that does not interfere with it’s operation afterwards – just solder 3 pin x 2 row male header on J8, and add 2 jumpers (or jumper wires) as shown on the picture:
+Now prepare the printer’s motherboard. It requires a simple modification, that does not interfere with it’s operation afterwards – just solder 3 pin x 2 row male header on J8, and add 2 jumpers (or jumper wires) as shown on the picture:   
 
 <a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image05-300x300.jpg" target="_blank">
 <img src='http://lokspace.eu/wp-content/uploads/2017/01/image05-300x300.jpg' width='200'>
@@ -87,7 +88,8 @@ click to enlarge
 
 #### Step 3
 
-Connect the ESP to J3 repsecting pinout
+Connect the ESP to J3 repsecting pinout   
+
 <a href="https://raw.githubusercontent.com/wiki/luc-github/ESP3D/images/Anet/image00-232x300.jpg" target="_blank">
 <img src='http://lokspace.eu/wp-content/uploads/2017/01/image00-232x300.jpg' width='200'>
 </a><br>
